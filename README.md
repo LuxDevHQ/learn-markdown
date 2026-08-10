@@ -1,6 +1,6 @@
 # Learn Markdown
 
-Welcome to **LuxDevHQ's beginner-friendly Markdown course**. Markdown is one of the most useful documentation skills for anyone working with data or software. You will meet it in GitHub, README files, Jupyter Notebooks, project documentation, technical tutorials, data dictionaries, API documentation, project reports, issues, pull requests, and open-source projects.
+Welcome to **LuxDevHQ's beginner-friendly Markdown guide**. Markdown is one of the most useful documentation skills for anyone working with data or software. You will meet it in GitHub, README files, Jupyter Notebooks, project documentation, technical tutorials, data dictionaries, API documentation, project reports, issues, pull requests, and open-source projects.
 
 No previous Markdown or GitHub experience is required. By the end, you will be able to turn a data project into a clear, professional `README.md`.
 
